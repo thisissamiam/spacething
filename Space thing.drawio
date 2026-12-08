@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="e7lQLPmjO02LrF5K6h6U">
-    <mxGraphModel dx="1350" dy="1706" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="894" dy="1501" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -217,6 +217,9 @@
         <mxCell id="m3Nzh7qZFXt9ViG4zerf-6" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#E8C36A;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#FFF6E0;shapeInside=1;" value="Do you have a pickaxe?" vertex="1">
           <mxGeometry height="98" width="119" x="855.5" y="844" as="geometry" />
         </mxCell>
+        <mxCell id="m3Nzh7qZFXt9ViG4zerf-27" edge="1" parent="1" source="m3Nzh7qZFXt9ViG4zerf-8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m3Nzh7qZFXt9ViG4zerf-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="m3Nzh7qZFXt9ViG4zerf-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Yes" vertex="1">
           <mxGeometry height="50" width="100" x="944" y="982" as="geometry" />
         </mxCell>
@@ -229,6 +232,9 @@
         <mxCell id="m3Nzh7qZFXt9ViG4zerf-15" edge="1" parent="1" source="m3Nzh7qZFXt9ViG4zerf-12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m3Nzh7qZFXt9ViG4zerf-14">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="m3Nzh7qZFXt9ViG4zerf-20" edge="1" parent="1" source="m3Nzh7qZFXt9ViG4zerf-12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m3Nzh7qZFXt9ViG4zerf-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="m3Nzh7qZFXt9ViG4zerf-12" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#E8C36A;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#FFF6E0;shapeInside=1;" value="Can you afford one from the pickaxe NPC?" vertex="1">
           <mxGeometry height="114" width="141" x="714.5" y="1092" as="geometry" />
         </mxCell>
@@ -238,8 +244,32 @@
         <mxCell id="m3Nzh7qZFXt9ViG4zerf-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="No" vertex="1">
           <mxGeometry height="50" width="100" x="640" y="1246" as="geometry" />
         </mxCell>
+        <mxCell id="m3Nzh7qZFXt9ViG4zerf-18" edge="1" parent="1" source="m3Nzh7qZFXt9ViG4zerf-16" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="ZByiIbJfLZ8RcwAc4hK7-1">
+          <mxGeometry relative="1" x="0.2187" as="geometry">
+            <Array as="points">
+              <mxPoint x="576.3" y="1364" />
+              <mxPoint x="576.3" y="1026.3" />
+              <mxPoint x="790" y="1026.3" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
         <mxCell id="m3Nzh7qZFXt9ViG4zerf-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Get back to work!" vertex="1">
           <mxGeometry height="50" width="100" x="640" y="1339" as="geometry" />
+        </mxCell>
+        <mxCell id="m3Nzh7qZFXt9ViG4zerf-24" edge="1" parent="1" source="m3Nzh7qZFXt9ViG4zerf-19" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m3Nzh7qZFXt9ViG4zerf-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m3Nzh7qZFXt9ViG4zerf-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Yes" vertex="1">
+          <mxGeometry height="50" width="100" x="805" y="1246" as="geometry" />
+        </mxCell>
+        <mxCell id="m3Nzh7qZFXt9ViG4zerf-26" edge="1" parent="1" source="m3Nzh7qZFXt9ViG4zerf-23" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="m3Nzh7qZFXt9ViG4zerf-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m3Nzh7qZFXt9ViG4zerf-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Buy it" vertex="1">
+          <mxGeometry height="50" width="100" x="805" y="1332" as="geometry" />
+        </mxCell>
+        <mxCell id="m3Nzh7qZFXt9ViG4zerf-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Go to the caves and mine endore" vertex="1">
+          <mxGeometry height="50" width="100" x="944" y="1427" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
